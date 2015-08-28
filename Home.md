@@ -1,3 +1,3 @@
 Welcome to the wikea wiki!
 
-[alle procedures]
+[Alle Procedures](alle procedures)
